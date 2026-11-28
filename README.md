@@ -1,7 +1,7 @@
 ## Hi, I'm Nick 👋
 
 CS senior at **UC San Diego**, graduating December 2026. I work on backend systems,
-data pipelines, and applied AI — comfortable from C and GPU kernels up through React.
+data pipelines, and applied AI — comfortable from C and GPU kernels up through Web dev.
 
 ### 🔗 [nicknguyen0201.github.io](https://nicknguyen0201.github.io) — portfolio, projects, and resume
 
